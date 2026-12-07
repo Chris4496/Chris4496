@@ -54,23 +54,8 @@
   <!-- Editorial tagline -->
   <text x="46" y="152" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#c2b39f">Building full-stack web apps, local LLM tools, and practical AI systems.</text>
 
-  <!-- Right-side minimalist editorial monogram badge (aligned to x=754 with keycap below) -->
-  <g transform="translate(754, 108)">
-    <circle cx="0" cy="0" r="44" fill="#241f1b" stroke="#7d6b58" stroke-width="2"/>
-    <circle cx="0" cy="0" r="37" fill="none" stroke="rgba(125,107,88,0.45)" stroke-width="1" stroke-dasharray="3 3"/>
-    <!-- 4 cardinal accent pins matching home.tsx portrait frame -->
-    <circle cx="0" cy="-44" r="3" fill="#e0914f"/>
-    <circle cx="0" cy="44" r="3" fill="#e0914f"/>
-    <circle cx="-44" cy="0" r="3" fill="#e0914f"/>
-    <circle cx="44" cy="0" r="3" fill="#e0914f"/>
-    <!-- Monogram & handle digits -->
-    <text x="0" y="3" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" letter-spacing="1" fill="#f5efe6">CK</text>
-    <line x1="-16" y1="11" x2="16" y2="11" stroke="#e0914f" stroke-width="1.2"/>
-    <text x="0" y="23" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" font-weight="600" letter-spacing="1.2" fill="#c2b39f">4496</text>
-  </g>
-
-  <!-- Bottom hairline above chips -->
-  <line x1="46" y1="166" x2="674" y2="166" stroke="rgba(125,107,88,0.45)" stroke-width="1" stroke-dasharray="2 3"/>
+  <!-- Full-width hairline above chips -->
+  <line x1="46" y1="166" x2="805" y2="166" stroke="rgba(125,107,88,0.45)" stroke-width="1" stroke-dasharray="2 3"/>
 
   <!-- Tactile stack chips -->
     <g transform="translate(46, 176)">
@@ -93,10 +78,4 @@
       <rect width="92" height="24" rx="3" fill="#2e2722" stroke="rgba(125,107,88,0.48)" stroke-width="1"/>
       <text x="46.0" y="15.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="500" fill="#f5efe6">Local LLMs</text>
     </g>
-
-  <!-- Subtle bottom-right typewriter keycap motif (center x=754, matching monogram) -->
-  <g transform="translate(703, 176)">
-    <rect width="102" height="24" rx="3" fill="#241f1b" stroke="rgba(125,107,88,0.45)" stroke-width="1"/>
-    <text x="51" y="15.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="600" fill="#c2b39f">↵ BUILD</text>
-  </g>
 </svg>
