@@ -8,19 +8,6 @@ Started coding at 13; previously worked on multi-omics kidney cancer survival pr
 
 ---
 
-### Selected Projects
-
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **[Unfold](https://github.com/Chris4496/Unfold)** | Private student voice diary with on-device PII de-identification, consent-gated social worker handoff, and multi-agent evals | React Native (Expo), Express, SQLite, Gemini, ElevenLabs | [Write-up](https://chriskwok.dev/projects/unfold) |
-| **[NorthLens](https://github.com/Chris4496/Northlens)** | Civic GenAI participatory-planning prototype for Hong Kong's Northern Metropolis with cited RAG answers & bilingual voice input | Next.js, TypeScript, Gemini, Supabase (`pgvector`), Leaflet | [Write-up](https://chriskwok.dev/projects/northlens) |
-| **[EasyCheckout](https://github.com/Chris4496/EasyCheckout)** | Automated multi-item checkout pipeline using OpenCV segmentation, ViT embeddings, and vector similarity search | Python, PyTorch (`timm`), ChromaDB, OpenCV, PySide6 | [Write-up](https://chriskwok.dev/projects/easy-checkout) |
-| **[Cool Shift](https://github.com/Chris4496/cool-shift)** | Personal AI energy assistant MVP for Hong Kong households turning smart-meter & tariff data into daily HK$ saving actions | Next.js, TypeScript, Tailwind CSS, Three.js, Leaflet | [Write-up](https://chriskwok.dev/projects/cool-shift) |
-| **[TCGA Multi-Omics Survival](https://github.com/Chris4496/tcga-analysis)** | PolyU research pipeline integrating 4 TCGA-KIRC omics layers with Cox models & Elastic Net (`0.739` C-index) | Python, scikit-learn, lifelines, pandas, matplotlib | [Blog Post](https://chriskwok.dev/blog/multi-omics-cancer-survival-prediction) |
-| **[The Dictionary Hub](https://github.com/Chris4496/TheDictionaryHub)** | Ad-free English dictionary aggregating definitions, pronunciations, and examples across Cambridge, Oxford & Merriam-Webster | React, TypeScript, FastAPI, BeautifulSoup4, Docker | [Live App](https://dictionary.chriskwok.dev) |
-
----
-
 ### Recent Writing
 
 - [Predicting Kidney Cancer Survival with Multi-Omics Data](https://chriskwok.dev/blog/multi-omics-cancer-survival-prediction)
