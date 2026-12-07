@@ -68,7 +68,7 @@
     </g>
     <g transform="translate(222, 176)">
       <rect width="118" height="24" rx="3" fill="#ece7dc" stroke="rgba(158,131,87,0.42)" stroke-width="1"/>
-      <text x="59.0" y="15.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="500" fill="#4a3f35">Next.js & React</text>
+      <text x="59.0" y="15.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="500" fill="#4a3f35">Next.js &amp; React</text>
     </g>
     <g transform="translate(348, 176)">
       <rect width="74" height="24" rx="3" fill="#ece7dc" stroke="rgba(158,131,87,0.42)" stroke-width="1"/>
