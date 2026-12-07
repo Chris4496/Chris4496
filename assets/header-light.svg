@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 232" width="840" height="232" role="img" aria-labelledby="title desc">
+  <title id="title">Chris Kwok — HKUST // SWE &amp; Applied AI</title>
+  <desc id="desc">Editorial typewriter header card for Chris Kwok, software engineer and HKUST student building web applications, local LLM tools, and applied AI systems.</desc>
+
+  <defs>
+    <pattern id="paper-dots-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="rgba(45,42,38,0.065)"/>
+    </pattern>
+  </defs>
+
+  <style>
+    @keyframes blink {
+      0%, 48% { opacity: 1; }
+      52%, 100% { opacity: 0; }
+    }
+    .caret {
+      animation: blink 1.15s steps(1, end) infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .caret { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <!-- Outer card surface -->
+  <rect x="2" y="2" width="836" height="228" rx="8" fill="#f7f5f0" stroke="#4a3f35" stroke-width="1.5"/>
+  <!-- Subtle paper dot texture -->
+  <rect x="3" y="3" width="834" height="226" rx="7" fill="url(#paper-dots-light)"/>
+  <!-- Inner editorial frame -->
+  <rect x="10" y="10" width="820" height="212" rx="4" fill="none" stroke="rgba(158,131,87,0.45)" stroke-width="1"/>
+
+  <!-- Top masthead bar -->
+  <rect x="11" y="11" width="818" height="32" rx="3" fill="#fcfbf8"/>
+  <line x1="10" y1="43" x2="830" y2="43" stroke="rgba(158,131,87,0.45)" stroke-width="1"/>
+
+  <!-- Masthead left: ribbon dot + editorial folio -->
+  <circle cx="29" cy="27" r="4" fill="#8b0000"/>
+  <text x="43" y="31" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#69553e">FOLIO 01 · HONG KONG · OPEN TO SWE &amp; AI ROLES</text>
+
+  <!-- Masthead right: site tag -->
+  <text x="805" y="31" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#8b4513">CHRISKWOK.DEV</text>
+
+  <!-- Left accent vertical ribbon -->
+  <rect x="32" y="62" width="3.5" height="94" rx="1.5" fill="#8b4513"/>
+
+  <!-- Main editorial title with subtle typewriter offset shadow -->
+  <text x="47.5" y="99.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="750" letter-spacing="-0.8" fill="rgba(45,42,38,0.12)">Chris Kwok</text>
+  <text x="46" y="98" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="750" letter-spacing="-0.8" fill="#4a3f35">Chris Kwok</text>
+
+  <!-- Monospace identity subtitle with OS-independent inline blinking caret -->
+  <text x="46" y="126" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15.5" font-weight="600" letter-spacing="0.2">
+    <tspan fill="#8b4513">HKUST</tspan><tspan fill="#9e8357"> // </tspan><tspan fill="#5f5245">SWE &amp; Applied AI</tspan><tspan class="caret" dx="4" fill="#8b4513">▌</tspan>
+  </text>
+
+  <!-- Editorial tagline -->
+  <text x="46" y="152" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#69553e">Building full-stack web apps, local LLM tools, and practical AI systems.</text>
+
+  <!-- Right-side minimalist editorial monogram badge (aligned to x=754 with keycap below) -->
+  <g transform="translate(754, 108)">
+    <circle cx="0" cy="0" r="44" fill="#fcfbf8" stroke="#4a3f35" stroke-width="2"/>
+    <circle cx="0" cy="0" r="37" fill="none" stroke="rgba(158,131,87,0.45)" stroke-width="1" stroke-dasharray="3 3"/>
+    <!-- 4 cardinal accent pins matching home.tsx portrait frame -->
+    <circle cx="0" cy="-44" r="3" fill="#8b4513"/>
+    <circle cx="0" cy="44" r="3" fill="#8b4513"/>
+    <circle cx="-44" cy="0" r="3" fill="#8b4513"/>
+    <circle cx="44" cy="0" r="3" fill="#8b4513"/>
+    <!-- Monogram & handle digits -->
+    <text x="0" y="3" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" letter-spacing="1" fill="#4a3f35">CK</text>
+    <line x1="-16" y1="11" x2="16" y2="11" stroke="#8b4513" stroke-width="1.2"/>
+    <text x="0" y="23" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" font-weight="600" letter-spacing="1.2" fill="#69553e">4496</text>
+  </g>
+
+  <!-- Bottom hairline above chips -->
+  <line x1="46" y1="166" x2="674" y2="166" stroke="rgba(158,131,87,0.45)" stroke-width="1" stroke-dasharray="2 3"/>
+
+  <!-- Tactile stack chips -->
+    <g transform="translate(46, 176)">
+      <rect width="92" height="24" rx="3" fill="#ece7dc" stroke="rgba(158,131,87,0.42)" stroke-width="1"/>
+      <text x="46.0" y="15.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="500" fill="#4a3f35">TypeScript</text>
+    </g>
+    <g transform="translate(146, 176)">
+      <rect width="68" height="24" rx="3" fill="#ece7dc" stroke="rgba(158,131,87,0.42)" stroke-width="1"/>
+      <text x="34.0" y="15.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="500" fill="#4a3f35">Python</text>
+    </g>
+    <g transform="translate(222, 176)">
+      <rect width="118" height="24" rx="3" fill="#ece7dc" stroke="rgba(158,131,87,0.42)" stroke-width="1"/>
+      <text x="59.0" y="15.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="500" fill="#4a3f35">Next.js & React</text>
+    </g>
+    <g transform="translate(348, 176)">
+      <rect width="74" height="24" rx="3" fill="#ece7dc" stroke="rgba(158,131,87,0.42)" stroke-width="1"/>
+      <text x="37.0" y="15.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="500" fill="#4a3f35">PyTorch</text>
+    </g>
+    <g transform="translate(430, 176)">
+      <rect width="92" height="24" rx="3" fill="#ece7dc" stroke="rgba(158,131,87,0.42)" stroke-width="1"/>
+      <text x="46.0" y="15.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="500" fill="#4a3f35">Local LLMs</text>
+    </g>
+
+  <!-- Subtle bottom-right typewriter keycap motif (center x=754, matching monogram) -->
+  <g transform="translate(703, 176)">
+    <rect width="102" height="24" rx="3" fill="#fcfbf8" stroke="rgba(158,131,87,0.45)" stroke-width="1"/>
+    <text x="51" y="15.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="600" fill="#69553e">↵ BUILD</text>
+  </g>
+</svg>
