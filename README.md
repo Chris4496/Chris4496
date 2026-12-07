@@ -1,4 +1,12 @@
-# Hi, I'm Chris Kwok
+<a href="https://chriskwok.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+    <img alt="Chris Kwok — HKUST // SWE & Applied AI" src="./assets/header-light.svg" width="100%">
+  </picture>
+</a>
+
+<br>
 
 Software engineer and student at **The Hong Kong University of Science and Technology (HKUST)**, building full-stack web applications, applied AI systems, and data science pipelines.
 
